@@ -102,9 +102,7 @@ These projects are described in my CV; their repositories are not currently link
 
 ### Winner — Islamabad Region, Zindigi Prize Hackathon (2023)
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
-
-Recognized as a member of the winning team representing **FAST-NUCES Islamabad** in the Zindigi Prize. The certificate was issued on **12 September 2023**.
+Recognized as a member of the winning team representing **FAST-NUCES Islamabad** in the Zindigi Prize Hackathon. The certificate was issued on **12 September 2023**.
 
 ## Certifications
 
