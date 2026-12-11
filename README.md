@@ -33,71 +33,75 @@ Previously, I worked as a **GenAI & Backend Engineering Intern at Emumba**, wher
 
 ## Featured Projects
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="10" alt="Animated blue section divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="10" alt="Blue section divider" />
 
-<table>
-<tr>
-<td width="18" valign="top"><img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="8" height="260" alt="Animated orange project timeline" /></td>
-<td valign="top">
-<strong>1. Feedback Intelligence System</strong><br/>
-<sub>FastAPI · PostgreSQL · pgvector · SentenceTransformers · Groq · Streamlit</sub><br/><br/>
-An end-to-end platform for turning customer feedback and knowledge-base documents into searchable, actionable insights.<br/><br/>
-&bull; Ingests feedback from CSV/JSON and knowledge-base files from TXT/Markdown/PDF.<br/>
-&bull; Uses Groq LLMs for sentiment, category, and aspect labeling.<br/>
-&bull; Generates 384-dimensional BGE-small-en-v1.5 embeddings and stores vectors in PostgreSQL with pgvector.<br/>
-&bull; Provides unified semantic search, cited RAG answers, analytics, and an agentic query planner.<br/><br/>
-<a href="https://github.com/ishtiaq-huccain/feedback-intelligence">Repository</a>
-</td>
-</tr>
-</table>
+### 1. Feedback Intelligence System
 
-<table>
-<tr>
-<td width="18" valign="top"><img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="8" height="260" alt="Animated orange project timeline" /></td>
-<td valign="top">
-<strong>2. TrackBench — Multi-Object Tracking &amp; Directional Counting</strong><br/>
-<sub>YOLO11 · ByteTrack · BoT-SORT · DeepSORT · PyTorch · ONNX · OpenCV</sub><br/><br/>
-A computer-vision pipeline for object detection, tracking, and directional line-crossing analytics.<br/><br/>
-&bull; Benchmarks ByteTrack, BoT-SORT, and DeepSORT with YOLO11 detectors.<br/>
-&bull; Fine-tunes detection on VisDrone2019-DET across 10 classes.<br/>
-&bull; Reports detector and tracking metrics, including mAP, MOTA, IDF1, ID switches, and FPS.<br/>
-&bull; Compares PyTorch and ONNX inference performance.<br/><br/>
-<a href="https://github.com/ishtiaq-huccain/TrackBench">Repository</a>
-</td>
-</tr>
-</table>
+<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="320" alt="Orange project timeline" />
 
-<table>
-<tr>
-<td width="18" valign="top"><img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="8" height="230" alt="Animated orange project timeline" /></td>
-<td valign="top">
-<strong>3. Secure Task Tracker API</strong><br/>
-<sub>Python · FastAPI · SQLAlchemy · JWT · SQLite</sub><br/><br/>
-A REST API demonstrating secure backend fundamentals and role-aware access.<br/><br/>
-&bull; User registration and JWT-based login.<br/>
-&bull; User/admin roles and protected endpoints.<br/>
-&bull; User-scoped task CRUD, search, filtering, and pagination.<br/>
-&bull; Admin endpoints for managing users, roles, and tasks.<br/><br/>
-<a href="https://github.com/ishtiaq-huccain/Secure-Task-Tracker-Backend-using-FastAPI">Repository</a>
-</td>
-</tr>
-</table>
+**FastAPI · PostgreSQL · pgvector · SentenceTransformers · Groq · Streamlit**
 
-<table>
-<tr>
-<td width="18" valign="top"><img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="8" height="230" alt="Animated orange project timeline" /></td>
-<td valign="top">
-<strong>4. Flight Delay Prediction</strong><br/>
-<sub>Python · Pandas · Scikit-learn · Random Forest · GridSearchCV</sub><br/><br/>
-A machine-learning pipeline combining flight and weather data to predict delays.<br/><br/>
-&bull; Integrates flight and weather datasets and performs preprocessing and exploratory analysis.<br/>
-&bull; Covers binary classification, multi-class delay classification, and delay-duration regression.<br/>
-&bull; Uses Random Forest models and GridSearchCV for model optimization.<br/>
-&bull; The project README reports approximately 81% binary classification accuracy on validation data.<br/><br/>
-<a href="https://github.com/ishtiaq-huccain/Flight-delay-Prediction-in-ML">Repository</a>
-</td>
-</tr>
-</table>
+An end-to-end platform for turning customer feedback and knowledge-base documents into searchable, actionable insights.
+
+- Ingests feedback from CSV/JSON and knowledge-base files from TXT/Markdown/PDF.
+- Uses Groq LLMs for sentiment, category, and aspect labeling.
+- Generates 384-dimensional BGE-small-en-v1.5 embeddings and stores vectors in PostgreSQL with pgvector.
+- Provides unified semantic search, cited RAG answers, analytics, and an agentic query planner.
+
+[Repository](https://github.com/ishtiaq-huccain/feedback-intelligence)
+
+<br clear="left"/>
+
+### 2. TrackBench — Multi-Object Tracking & Directional Counting
+
+<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="320" alt="Orange project timeline" />
+
+**YOLO11 · ByteTrack · BoT-SORT · DeepSORT · PyTorch · ONNX · OpenCV**
+
+A computer-vision pipeline for object detection, tracking, and directional line-crossing analytics.
+
+- Benchmarks ByteTrack, BoT-SORT, and DeepSORT with YOLO11 detectors.
+- Fine-tunes detection on VisDrone2019-DET across 10 classes.
+- Reports detector and tracking metrics, including mAP, MOTA, IDF1, ID switches, and FPS.
+- Compares PyTorch and ONNX inference performance.
+
+[Repository](https://github.com/ishtiaq-huccain/TrackBench)
+
+<br clear="left"/>
+
+### 3. Secure Task Tracker API
+
+<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="250" alt="Orange project timeline" />
+
+**Python · FastAPI · SQLAlchemy · JWT · SQLite**
+
+A REST API demonstrating secure backend fundamentals and role-aware access.
+
+- User registration and JWT-based login.
+- User/admin roles and protected endpoints.
+- User-scoped task CRUD, search, filtering, and pagination.
+- Admin endpoints for managing users, roles, and tasks.
+
+[Repository](https://github.com/ishtiaq-huccain/Secure-Task-Tracker-Backend-using-FastAPI)
+
+<br clear="left"/>
+
+### 4. Flight Delay Prediction
+
+<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="250" alt="Orange project timeline" />
+
+**Python · Pandas · Scikit-learn · Random Forest · GridSearchCV**
+
+A machine-learning pipeline combining flight and weather data to predict delays.
+
+- Integrates flight and weather datasets and performs preprocessing and exploratory analysis.
+- Covers binary classification, multi-class delay classification, and delay-duration regression.
+- Uses Random Forest models and GridSearchCV for model optimization.
+- The project README reports approximately 81% binary classification accuracy on validation data.
+
+[Repository](https://github.com/ishtiaq-huccain/Flight-delay-Prediction-in-ML)
+
+<br clear="left"/>
 
 ## Additional Selected Work
 
