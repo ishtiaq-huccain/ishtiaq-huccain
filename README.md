@@ -16,6 +16,8 @@
 
 ## About Me
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 I'm an **AI Engineer and FAST-NUCES Artificial Intelligence graduate** interested in building practical AI products—from data ingestion and model integration to APIs, retrieval systems, and user-facing applications.
 
 My work focuses on:
@@ -31,7 +33,11 @@ Previously, I worked as a **GenAI & Backend Engineering Intern at Emumba**, wher
 
 ## Featured Projects
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 ### 1. Feedback Intelligence System
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 **FastAPI · PostgreSQL · pgvector · SentenceTransformers · Groq · Streamlit**
 
 An end-to-end platform for turning customer feedback and knowledge-base documents into searchable, actionable insights.
@@ -44,6 +50,8 @@ An end-to-end platform for turning customer feedback and knowledge-base document
 [Repository](https://github.com/ishtiaq-huccain/feedback-intelligence)
 
 ### 2. TrackBench — Multi-Object Tracking & Directional Counting
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 **YOLO11 · ByteTrack · BoT-SORT · DeepSORT · PyTorch · ONNX · OpenCV**
 
 A computer-vision pipeline for object detection, tracking, and directional line-crossing analytics.
@@ -56,6 +64,8 @@ A computer-vision pipeline for object detection, tracking, and directional line-
 [Repository](https://github.com/ishtiaq-huccain/TrackBench)
 
 ### 3. Secure Task Tracker API
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 **Python · FastAPI · SQLAlchemy · JWT · SQLite**
 
 A REST API demonstrating secure backend fundamentals and role-aware access.
@@ -68,6 +78,8 @@ A REST API demonstrating secure backend fundamentals and role-aware access.
 [Repository](https://github.com/ishtiaq-huccain/Secure-Task-Tracker-Backend-using-FastAPI)
 
 ### 4. Flight Delay Prediction
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 **Python · Pandas · Scikit-learn · Random Forest · GridSearchCV**
 
 A machine-learning pipeline combining flight and weather data to predict delays.
@@ -81,6 +93,8 @@ A machine-learning pipeline combining flight and weather data to predict delays.
 
 ## Additional Selected Work
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 These projects are described in my CV; their repositories are not currently linked from this public profile.
 
 - **Residea.ai — AI Real Estate Platform:** Hybrid XGBoost and collaborative-filtering recommendations, ROI estimates, property verification signals, and a computer-vision renovation experience using YOLOv8, MobileNetV2, and a LoRA fine-tuned Stable Diffusion model.
@@ -88,11 +102,17 @@ These projects are described in my CV; their repositories are not currently link
 
 ## Awards & Recognition
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 ### Winner — Islamabad Region, Zindigi Prize Hackathon (2023)
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 
 Recognized as a member of the winning team representing **FAST-NUCES Islamabad** in the Zindigi Prize. The certificate was issued on **12 September 2023**.
 
 ## Certifications
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
 
 - **Introduction to Model Context Protocol** — Anthropic | Jun 2026
 - **Introduction to Generative AI: Art of the Possible** — Amazon Web Services (AWS) | Jun 2026
@@ -106,6 +126,8 @@ Recognized as a member of the winning team representing **FAST-NUCES Islamabad**
 
 ## Leadership & Volunteering
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 - **Campus Director — Zindigi Prize** | Sep 2022 – Aug 2023  
   Led and collaborated with a campus team to encourage innovation, student participation, and entrepreneurial activities.
 
@@ -116,6 +138,8 @@ Recognized as a member of the winning team representing **FAST-NUCES Islamabad**
   Participated in flood relief efforts in the Naltar region, providing first-aid support and helping distribute emergency supplies and support evacuation activities.
 
 ## Tech Stack
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,js,fastapi,flask,django,postgres,mysql,pytorch,tensorflow,opencv,git,github,docker,linux,react&perline=8" alt="Technology stack icons" />
@@ -129,10 +153,14 @@ Recognized as a member of the winning team representing **FAST-NUCES Islamabad**
 
 ## Experience
 
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
+
 - **Emumba — GenAI & Backend Engineering Intern** | Jul 2025 – Aug 2025
 - **Saylani Mass IT Training Program — AI & Chatbot** | Dec 2023 – Aug 2024
 
 ## GitHub Activity
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="6" alt="Animated blue section divider" />
 
 <div align="center">
 
@@ -144,6 +172,8 @@ Recognized as a member of the winning team representing **FAST-NUCES Islamabad**
 </div>
 
 ### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
 
 <div align="center">
   <picture>
