@@ -86,19 +86,48 @@ These projects are described in my CV; their repositories are not currently link
 - **Residea.ai — AI Real Estate Platform:** Hybrid XGBoost and collaborative-filtering recommendations, ROI estimates, property verification signals, and a computer-vision renovation experience using YOLOv8, MobileNetV2, and a LoRA fine-tuned Stable Diffusion model.
 - **Legal Document RAG Q&A:** Retrieval over 385 Indian court judgments and 15,430 semantic chunks, using BGE embeddings, ChromaDB, Groq/LLaMA-3, and source-cited answers.
 
+## Awards & Recognition
+
+### Winner — Islamabad Region, Zindigi Prize Hackathon (2023)
+
+Recognized as a member of the winning team representing **FAST-NUCES Islamabad** in the Zindigi Prize. The certificate was issued on **12 September 2023**.
+
+## Certifications
+
+- **Introduction to Model Context Protocol** — Anthropic | Jun 2026
+- **Introduction to Generative AI: Art of the Possible** — Amazon Web Services (AWS) | Jun 2026
+- **Emumbaship 2025 Badge** — Certopus | Sep 2025
+- **Fundamentals of Retrieval Augmented Generation (RAG)** — Emumba | Jul 2025
+- **Multi AI Agent Systems with crewAI!** — DeepLearning.AI | Jul 2025
+- **Introduction to GenAI and LLMs** — Emumba | Jul 2025
+- **Introduction to Artificial Intelligence** — IBM | Mar 2023
+- **Pandas** — Kaggle | Nov 2023
+- **Python for Data Analysis Full Bootcamp** — Udemy | Apr 2023
+
+## Leadership & Volunteering
+
+- **Campus Director — Zindigi Prize** | Sep 2022 – Aug 2023  
+  Led and collaborated with a campus team to encourage innovation, student participation, and entrepreneurial activities.
+
+- **Social Media Officer — NaSCon, FAST-NUCES** | Jan 2023 – Present  
+  Supports event communications and manages the NaSCon Facebook presence.
+
+- **Volunteer — Pakistan Red Crescent Society (PRCS)** | Jun 2015  
+  Participated in flood relief efforts in the Naltar region, providing first-aid support and helping distribute emergency supplies and support evacuation activities.
+
 ## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,js,fastapi,flask,django,postgres,mysql,pytorch,tensorflow,opencv,git,github,docker,linux,react&perline=8" alt="Technology stack icons" />
 </div>
 
-**AI / GenAI:** RAG · LLMs · LangChain · CrewAI · SentenceTransformers · Vector Search · Prompt Engineering
+**AI / GenAI:** RAG · LLMs · LangChain · CrewAI · SentenceTransformers · Vector Search · Prompt Engineering · MCP
 
 **Backend & Data:** FastAPI · Flask · Django REST Framework · SQLAlchemy · PostgreSQL · pgvector · ChromaDB
 
 **ML & Vision:** Scikit-learn · PyTorch · TensorFlow · OpenCV · YOLO
 
-## Experience & Learning
+## Experience
 
 - **Emumba — GenAI & Backend Engineering Intern** | Jul 2025 – Aug 2025
 - **Saylani Mass IT Training Program — AI & Chatbot** | Dec 2023 – Aug 2024
