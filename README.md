@@ -33,11 +33,9 @@ Previously, I worked as a **GenAI & Backend Engineering Intern at Emumba**, wher
 
 ## Featured Projects
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="10" alt="Blue section divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-heading-line.svg" width="100%" height="10" alt="Animated blue section divider" />
 
 ### 1. Feedback Intelligence System
-
-<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="320" alt="Orange project timeline" />
 
 **FastAPI · PostgreSQL · pgvector · SentenceTransformers · Groq · Streamlit**
 
@@ -50,11 +48,7 @@ An end-to-end platform for turning customer feedback and knowledge-base document
 
 [Repository](https://github.com/ishtiaq-huccain/feedback-intelligence)
 
-<br clear="left"/>
-
 ### 2. TrackBench — Multi-Object Tracking & Directional Counting
-
-<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="320" alt="Orange project timeline" />
 
 **YOLO11 · ByteTrack · BoT-SORT · DeepSORT · PyTorch · ONNX · OpenCV**
 
@@ -67,11 +61,7 @@ A computer-vision pipeline for object detection, tracking, and directional line-
 
 [Repository](https://github.com/ishtiaq-huccain/TrackBench)
 
-<br clear="left"/>
-
 ### 3. Secure Task Tracker API
-
-<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="250" alt="Orange project timeline" />
 
 **Python · FastAPI · SQLAlchemy · JWT · SQLite**
 
@@ -84,11 +74,7 @@ A REST API demonstrating secure backend fundamentals and role-aware access.
 
 [Repository](https://github.com/ishtiaq-huccain/Secure-Task-Tracker-Backend-using-FastAPI)
 
-<br clear="left"/>
-
 ### 4. Flight Delay Prediction
-
-<img align="left" src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-vertical-line.svg" width="12" height="250" alt="Orange project timeline" />
 
 **Python · Pandas · Scikit-learn · Random Forest · GridSearchCV**
 
@@ -100,8 +86,6 @@ A machine-learning pipeline combining flight and weather data to predict delays.
 - The project README reports approximately 81% binary classification accuracy on validation data.
 
 [Repository](https://github.com/ishtiaq-huccain/Flight-delay-Prediction-in-ML)
-
-<br clear="left"/>
 
 ## Additional Selected Work
 
