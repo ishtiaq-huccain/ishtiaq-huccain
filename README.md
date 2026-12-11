@@ -23,13 +23,16 @@ I'm an **AI Engineer and FAST-NUCES Artificial Intelligence graduate** intereste
 My work focuses on:
 
 - **Generative AI:** Retrieval-Augmented Generation (RAG), LLM applications, embeddings, and agentic workflows.
+ 
 - **Backend engineering:** Python, FastAPI, REST APIs, PostgreSQL, and service-oriented application design.
+  
 - **Machine learning:** model development, evaluation, feature engineering, and predictive analytics.
+  
 - **Computer vision:** object detection, multi-object tracking, and image-based applications.
 
 Previously, I worked as a **GenAI & Backend Engineering Intern at Emumba**, where I built a feedback intelligence platform using FastAPI, PostgreSQL/pgvector, and Groq-hosted LLMs.
 
-📍 Islamabad, Pakistan · 🎓 BS Artificial Intelligence, FAST-NUCES (2022–2026)
+#### 📍 Islamabad, Pakistan · 🎓 BS Artificial Intelligence, FAST-NUCES (2022–2026)
 
 ## Featured Projects
 
