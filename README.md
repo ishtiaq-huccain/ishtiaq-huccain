@@ -37,7 +37,7 @@ Previously, I worked as a **GenAI & Backend Engineering Intern at Emumba**, wher
 
 ### 1. Feedback Intelligence System
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 **FastAPI · PostgreSQL · pgvector · SentenceTransformers · Groq · Streamlit**
 
 An end-to-end platform for turning customer feedback and knowledge-base documents into searchable, actionable insights.
@@ -51,7 +51,7 @@ An end-to-end platform for turning customer feedback and knowledge-base document
 
 ### 2. TrackBench — Multi-Object Tracking & Directional Counting
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 **YOLO11 · ByteTrack · BoT-SORT · DeepSORT · PyTorch · ONNX · OpenCV**
 
 A computer-vision pipeline for object detection, tracking, and directional line-crossing analytics.
@@ -65,7 +65,7 @@ A computer-vision pipeline for object detection, tracking, and directional line-
 
 ### 3. Secure Task Tracker API
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 **Python · FastAPI · SQLAlchemy · JWT · SQLite**
 
 A REST API demonstrating secure backend fundamentals and role-aware access.
@@ -79,7 +79,7 @@ A REST API demonstrating secure backend fundamentals and role-aware access.
 
 ### 4. Flight Delay Prediction
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 **Python · Pandas · Scikit-learn · Random Forest · GridSearchCV**
 
 A machine-learning pipeline combining flight and weather data to predict delays.
@@ -106,7 +106,7 @@ These projects are described in my CV; their repositories are not currently link
 
 ### Winner — Islamabad Region, Zindigi Prize Hackathon (2023)
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 
 Recognized as a member of the winning team representing **FAST-NUCES Islamabad** in the Zindigi Prize. The certificate was issued on **12 September 2023**.
 
@@ -173,7 +173,7 @@ Recognized as a member of the winning team representing **FAST-NUCES Islamabad**
 
 ### Contribution Snake
 
-<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/orange-subheading-line.svg" width="100%" height="5" alt="Animated orange project divider" />
+<img src="https://raw.githubusercontent.com/ishtiaq-huccain/ishtiaq-huccain/main/assets/blue-vertical-line.svg" width="10" height="58" alt="Animated blue vertical project divider" />
 
 <div align="center">
   <picture>
